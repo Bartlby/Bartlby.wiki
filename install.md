@@ -17,22 +17,6 @@ If you have any question email:
 
 # Getting Source Code
 
-## Tar.gz
-
-You should get the current release or SVN tarball at
-
-[http://www.bartlby.org/cvs/get.php](http://www.bartlby.org/cvs/get.php "http://www.bartlby.org/cvs/get.php")
-(SVN nightly build)
-
-[http://sourceforge.net/project/showfiles.php?group\_id=146886](http://sourceforge.net/project/showfiles.php?group_id=146886 "http://sourceforge.net/project/showfiles.php?group_id=146886")
-(Latest Release)
-
-You should usually download it to `'/usr/local/src/`' and then
-unpack it
-
-    cd /usr/local/src/
-    wget ''URL''
-    tar xjvf bartlby-X.Y.Z.tar.gz
 
 ## GIT
 
@@ -73,6 +57,8 @@ you should have there the following direcotrys
 -   bartlby-extensions
     -   a few sample .SO extensions for bartlby
 
+-   bartlby-agent
+    -   the monitoring agent
 
 in the follwing steps your are guided through the installation of
 bartlby
