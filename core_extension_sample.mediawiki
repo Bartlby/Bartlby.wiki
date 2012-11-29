@@ -4,6 +4,8 @@ File: Makefile
 
 <code>
 BARTLBY_BASE=/storage/SF.NET/BARTLBY/bartlby-core/
+
+
 include ${BARTLBY_BASE}/Makefile.conf
 
 HELLOWORLD = ${BARTLBY_BASE}/src/global.o  ${BARTLBY_BASE}/src/config.o helloworld.o
