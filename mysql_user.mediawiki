@@ -1,0 +1,16 @@
+= synopsis =
+
+sets the mysql user to use
+<code>
+mysql_user=USERNAME
+</code>
+
+= Preferred Values =
+
+
+<code>
+bartlby
+</code>
+
+= enables config options =
+

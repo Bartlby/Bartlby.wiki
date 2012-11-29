@@ -1,0 +1,16 @@
+= synopsis =
+
+sets the mysql host to connect to
+<code>
+mysql_host=HOSTNAME
+</code>
+
+= Preferred Values =
+
+
+<code>
+mysql_host=localhost
+</code>
+
+= enables config options =
+

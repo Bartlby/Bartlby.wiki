@@ -1,0 +1,33 @@
+newest on top:
+
+
+{| class="wikitable sortable" border=1
+!code name            !!version    
+|-
+|  [[wp>autobot || autobot]]                     ||  1.3.1     
+|-
+|  [[wp>Zero-Eight || Zero-Eight]]                     ||  1.3.0     
+|-
+|  [[wp>neuron || neuron]]                     ||  1.2.8     
+|-
+|  [[wp>Cobalamin || b12]]                     ||  1.2.7     
+|-
+|  [[wp>Multiple_sclerosis || enc.dis]]         ||  1.2.6     
+|-
+|  [[wp>Plaques]]         ||  1.2.4     
+|-
+|  [[wp>Cerebrum]]         ||  1.2.3     
+|-
+|  [[wp>Druid]]         ||  1.2.2     
+|-
+|  [[wp>Ictineo II]]    ||  1.2.1b    
+|-
+|  [[wp>Cetirizin]]     ||  1.1.9a    
+|-
+|  [[wp>Naproxen]]     ||  1.1.8a    
+|-
+|  [[wp>Lentia]]     ||  1.1.5a    
+|-
+|  [[wp>Throne]]     ||  1.1.4a    
+|-
+|}
