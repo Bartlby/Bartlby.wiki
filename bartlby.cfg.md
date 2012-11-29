@@ -2,7 +2,6 @@
 
 Following options are required for the core configuration
 
-<<<<<<< HEAD
 -   [core\_performance](core_performance "core_performance")
 -   [data\_library](data_library "data_library")
 -   [max\_concurent\_checks](max_concurent_checks "max_concurent_checks")
@@ -30,9 +29,6 @@ Following options are required for the core configuration
 -   [extension](extension "extension")
 -   [instant\_write\_back](instant_write_back "instant_write_back")
 -   [portier\_use\_ssl](portier_use_ssl "portier_use_ssl")
-=======
->>>>>>> 759ba40209c903320a9c02719bfecea330301e72
-    (0|1)
 -   [max\_load](max_load "max_load")
 -   [sched\_micros\_before\_after\_check](sched_micros_before_after_check "sched_micros_before_after_check")
 
