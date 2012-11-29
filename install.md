@@ -63,7 +63,7 @@ you should have there the following direcotrys
 in the follwing steps your are guided through the installation of
 bartlby
 
-**disable SELinux (/etc/selinux/config), if you are using it**![;-)](/var/www/htdocs/bartlby.januschka.com/wiki.bartlby.org/dokuwiki/bin/lib/images/smileys/icon_wink.gif)
+**disable SELinux (/etc/selinux/config), if you are using it**!(/var/www/htdocs/bartlby.januschka.com/wiki.bartlby.org/dokuwiki/bin/lib/images/smileys/icon_wink.gif)
 
 ### Mysql Database initialization
 
