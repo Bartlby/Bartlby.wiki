@@ -2,7 +2,7 @@
 
 Following options are required for the core configuration
 
--   [core\_performance]
+-   [core\_performance](core_performance)
 -   [data\_library](/var/www/htdocs/bartlby.januschka.com/wiki.bartlby.org/dokuwiki/bin/doku.php?id=data_library "data_library")
 -   [max\_concurent\_checks](/var/www/htdocs/bartlby.januschka.com/wiki.bartlby.org/dokuwiki/bin/doku.php?id=max_concurent_checks "max_concurent_checks")
 -   [shm\_key](/var/www/htdocs/bartlby.januschka.com/wiki.bartlby.org/dokuwiki/bin/doku.php?id=shm_key "shm_key")
