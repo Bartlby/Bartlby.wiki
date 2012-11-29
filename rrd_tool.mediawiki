@@ -1,0 +1,16 @@
+= synopsis =
+
+Set the path to the RRD tool the performance handler are using (should)
+<code>
+rrd_tool=/path/to/rrdtool
+</code>
+
+= Preferred Values =
+
+
+<code>
+/var/www/htdocs/rrd
+</code>
+
+= enables config options =
+

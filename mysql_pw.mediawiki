@@ -1,0 +1,16 @@
+= synopsis =
+
+sets the mysql password
+<code>
+mysql_pw=PASSWORD
+</code>
+
+= Preferred Values =
+
+
+<code>
+:-) guess
+</code>
+
+= enables config options =
+

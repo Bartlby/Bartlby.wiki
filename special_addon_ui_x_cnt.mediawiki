@@ -1,0 +1,18 @@
+= synopsis =
+
+sets the amount of special addons for a specified service id
+
+
+
+
+<code>
+special_addon_ui_SERVICEID_cnt=1
+</code>
+
+= Preferred Values =
+
+
+
+
+= enables config options =
+

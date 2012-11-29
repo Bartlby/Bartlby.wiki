@@ -1,0 +1,17 @@
+= synopsis =
+
+Set the Path where your triggers are located
+
+<code>
+trigger_dir=/fs/path/to/dir
+</code>
+
+= Preferred Values =
+
+
+<code>
+/usr/local/bartlby/trigger
+</code>
+
+= enables config options =
+

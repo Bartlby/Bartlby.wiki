@@ -1,0 +1,17 @@
+= synopsis =
+
+sets the directory where the pidfile (bartlby.pid) should be saved
+
+<code>
+pidfile_dir=/path/to/dir
+</code>
+
+= Preferred Values =
+
+
+<code>
+/usr/local/bartlby/
+</code>
+
+= enables config options =
+

@@ -1,0 +1,19 @@
+= synopsis =
+
+sets the NUMBER of parallel running checks, this is a good tuning option if you have many many services
+
+
+
+<code>
+max_concurent_checks=10
+</code>
+
+= Preferred Values =
+
+
+<code>
+30
+</code>
+
+= enables config options =
+

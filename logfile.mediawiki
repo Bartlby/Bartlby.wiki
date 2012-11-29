@@ -1,0 +1,17 @@
+= synopsis =
+
+Set the path to the directory where the logfiles shoult be safed
+
+<code>
+logfile=/path/to/directory/
+</code>
+
+= Preferred Values =
+
+
+<code>
+/usr/local/bartlby/var/
+</code>
+
+= enables config options =
+

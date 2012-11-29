@@ -1,0 +1,17 @@
+= synopsis =
+
+Specifies if the core should run as deamon or not
+
+<code>
+logfile=bool
+</code>
+
+= Preferred Values =
+
+
+<code>
+true
+</code>
+
+= enables config options =
+

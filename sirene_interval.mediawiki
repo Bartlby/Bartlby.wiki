@@ -1,0 +1,17 @@
+= synopsis =
+
+Specifies the intervall in seconds of triggering notifications when system is in so called sirene mode
+
+<code>
+sirene_interval=60
+</code>
+
+= Preferred Values =
+
+
+<code>
+60
+</code>
+
+= enables config options =
+

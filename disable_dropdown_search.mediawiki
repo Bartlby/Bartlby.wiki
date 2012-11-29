@@ -1,0 +1,16 @@
+= synopsis =
+
+set this to true if you want to disable the default dropdown search, rembeber you should then enable the [[ajaxed]] option
+<code>
+disable_dropdown_search=bool
+</code>
+
+= Preferred Values =
+
+
+<code>
+false
+</code>
+
+= enables config options =
+

@@ -1,0 +1,19 @@
+= synopsis =
+
+Specifies a integer value
+if the value is higher then the current system load the checks will be skipped
+so the agent isnt giving a stressed machine the rest ;)
+
+<code>
+agent_load_limit=20
+</code>
+
+= Preferred Values =
+
+
+<code>
+30
+</code>
+
+= enables config options =
+

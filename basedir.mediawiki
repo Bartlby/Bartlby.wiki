@@ -1,0 +1,17 @@
+= synopsis =
+
+Set Basedir, where the daemon chdirs() to
+
+<code>
+basedir=/fs/path/to/dir
+</code>
+
+= Preferred Values =
+
+
+<code>
+/usr/local/bartlby/
+</code>
+
+= enables config options =
+

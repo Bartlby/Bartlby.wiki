@@ -1,0 +1,16 @@
+= synopsis =
+
+with this option you can globaly disable all performance handler calls
+<code>
+perfhandler_enabled=bool
+</code>
+
+= Preferred Values =
+
+
+<code>
+true
+</code>
+
+= enables config options =
+

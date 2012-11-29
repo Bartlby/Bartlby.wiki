@@ -1,0 +1,68 @@
+= Core =
+
+Following options are required for the core configuration
+
+
+*[[core_performance]]
+*[[data_library]]
+*[[max_concurent_checks]]
+*[[shm_key]]
+*[[shm_size]]
+*[[trigger_dir]]
+*[[basedir]]
+*[[user]]
+*[[logfile]]
+*[[daemon]]
+*[[performance_dir]]
+*[[pidfile_dir]]
+*[[sched_round_pause]]
+*[[sirene_interval]]
+*[[trigger_msg]]
+*[[mysql_host]]
+*[[mysql_user]]
+*[[mysql_pw]]
+*[[mysql_db]]
+*[[perfhandler_enabled]]
+*[[replication]]
+*[[performance_rrd_htdocs]]
+*[[rrd_tool]]
+*[[extension_count]]
+*[[extension]]
+*[[instant_write_back]]
+*[[portier_use_ssl]] (0|1)
+*[[max_load]]
+*[[sched_micros_before_after_check]]
+
+
+
+= Agent =
+*[[agent_plugin_dir]]
+*[[allowed_ips]]
+*[[agent_load_limit]]
+*[[agent_use_ssl]] (0 || 1)
+*[[agent_log_execs]] --> only on V2 agent
+*[[host_name_allowed]]
+
+= UI =
+*[[services_per_page]]
+*[[ajaxed]]
+*[[disable_dropdown_search]]
+*[[xml_remote_count]]
+*[[xml_remote]]
+*[[xml_alias]]
+*[[special_addon_ui_x]]
+*[[special_addon_ui_x_cnt]]
+*[[special_addon_ui_x_x_name]]
+*[[super_user]]
+*[[quickview_enabled]]
+*[[new.service.interval]]
+*[[new.service.type]]
+*[[new.service.ack]]
+*[[new.service.retain]]
+*[[new.service.active.tcptimeout]]
+*[[new.service.active.plugin]]
+*[[new.service.active.arguments]]
+*[[new.service.passive.timeout]]
+*[[sync_auto_register]]
+*[[sync_exclude_clients]]
+*[[sync_default_pkg]]

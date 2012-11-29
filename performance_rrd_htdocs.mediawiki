@@ -1,0 +1,17 @@
+= synopsis =
+
+The performance handlers use (should) this optiones to know where to save performance data i.e.: RRD databases, Images
+
+<code>
+performance_rrd_htdocs=/path/on/fs
+</code>
+
+= Preferred Values =
+
+
+<code>
+/var/www/htdocs/rrd
+</code>
+
+= enables config options =
+
