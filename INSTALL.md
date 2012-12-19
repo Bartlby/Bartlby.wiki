@@ -1,4 +1,3 @@
-
 # INSTALLATION
 This document tries to guide you through the installation process of bartlby.
 
@@ -182,3 +181,37 @@ copy following script: ([run.sh](run.sh)) to /usr/local/bartlby-agent/
 Add the following cronjob
 `*/1 * * * * /usr/local/bartlby-agent/run.sh`
 
+# Starting it Up
+## Core
+```shell
+cd /opt/bartlby/
+etc/bartlby.startup start
+tail -f var/log/bartlby*
+```
+
+You can link the bartlby.startup script in your normal RC directorys for automatic startup/shutdown  
+e.g.: on a debian system:  
+
+```shell
+cd /usr/local/bartlby/
+cp etc/bartlby.startup /etc/init.d/bartlby
+update-rc.d bartlby defaults
+```
+
+## UI
+Should be up and running if your apache runs
+
+## Agent
+Should be already running with your inted/xinetd
+
+
+## Configuration
+
+Basicly the Syntax of the Config file is as follow  
+
+```shell
+KEY=VALE  
+KEY1=VALUE1  
+```
+
+Refer to a detailed list and description of all current options [bartlby.cfg](bartlby.cfg)
