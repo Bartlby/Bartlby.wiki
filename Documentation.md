@@ -1,5 +1,3 @@
 # Installation
+(INSTALL)[INSTALL]
 
-
-
-# Be Part of it
