@@ -1,3 +1,2 @@
 # Installation
-(INSTALL)[INSTALL]
-
+[INSTALL](INSTALL)
