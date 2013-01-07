@@ -1,4 +1,4 @@
-Output Path 
+
 # Core
 
 Following options are required for the core configuration
@@ -7,120 +7,120 @@ Following options are required for the core configuration
 
 * [core_performance](core_performance)
 
-* [data_library]({{ site.url }}/{{ page.lang }}/data_library.html)
+* [data_library](data_library)
 
-* [max_concurent_checks]({{ site.url }}/{{ page.lang }}/max_concurent_checks.html)
+* [max_concurent_checks](max_concurent_checks)
 
-* [shm_key]({{ site.url }}/{{ page.lang }}/shm_key.html)
+* [shm_key](shm_key)
 
-* [shm_size]({{ site.url }}/{{ page.lang }}/shm_size.html)
+* [shm_size](shm_size)
 
-* [trigger_dir]({{ site.url }}/{{ page.lang }}/trigger_dir.html)
+* [trigger_dir](trigger_dir)
 
-* [basedir]({{ site.url }}/{{ page.lang }}/basedir.html)
+* [basedir](basedir)
 
-* [user]({{ site.url }}/{{ page.lang }}/user.html)
+* [user](user)
 
-* [logfile]({{ site.url }}/{{ page.lang }}/logfile.html)
+* [logfile](logfile)
 
-* [daemon]({{ site.url }}/{{ page.lang }}/daemon.html)
+* [daemon](daemon)
 
-* [performance_dir]({{ site.url }}/{{ page.lang }}/performance_dir.html)
+* [performance_dir](performance_dir)
 
-* [pidfile_dir]({{ site.url }}/{{ page.lang }}/pidfile_dir.html)
+* [pidfile_dir](pidfile_dir)
 
-* [sched_round_pause]({{ site.url }}/{{ page.lang }}/sched_round_pause.html)
+* [sched_round_pause](sched_round_pause)
 
-* [sirene_interval]({{ site.url }}/{{ page.lang }}/sirene_interval.html)
+* [sirene_interval](sirene_interval)
 
-* [trigger_msg]({{ site.url }}/{{ page.lang }}/trigger_msg.html)
+* [trigger_msg](trigger_msg)
 
-* [mysql_host]({{ site.url }}/{{ page.lang }}/mysql_host.html)
+* [mysql_host](mysql_host)
 
-* [mysql_user]({{ site.url }}/{{ page.lang }}/mysql_user.html)
+* [mysql_user](mysql_user)
 
-* [mysql_pw]({{ site.url }}/{{ page.lang }}/mysql_pw.html)
+* [mysql_pw](mysql_pw)
 
-* [mysql_db]({{ site.url }}/{{ page.lang }}/mysql_db.html)
+* [mysql_db](mysql_db)
 
-* [perfhandler_enabled]({{ site.url }}/{{ page.lang }}/perfhandler_enabled.html)
+* [perfhandler_enabled](perfhandler_enabled)
 
-* [replication]({{ site.url }}/{{ page.lang }}/replication.html)
+* [replication](replication)
 
-* [performance_rrd_htdocs]({{ site.url }}/{{ page.lang }}/performance_rrd_htdocs.html)
+* [performance_rrd_htdocs](performance_rrd_htdocs)
 
-* [rrd_tool]({{ site.url }}/{{ page.lang }}/rrd_tool.html)
+* [rrd_tool](rrd_tool)
 
-* [extension_count]({{ site.url }}/{{ page.lang }}/extension_count.html)
+* [extension_count](extension_count)
 
-* [extension]({{ site.url }}/{{ page.lang }}/extension.html)
+* [extension](extension)
 
-* [instant_write_back]({{ site.url }}/{{ page.lang }}/instant_write_back.html)
+* [instant_write_back](instant_write_back)
 
-* [portier_use_ssl]({{ site.url }}/{{ page.lang }}/portier_use_ssl.html) (0|1)
+* [portier_use_ssl](portier_use_ssl) (0|1)
 
-* [max_load]({{ site.url }}/{{ page.lang }}/max_load.html)
+* [max_load](max_load)
 
-* [sched_micros_before_after_check]({{ site.url }}/{{ page.lang }}/sched_micros_before_after_check.html)
+* [sched_micros_before_after_check](sched_micros_before_after_check)
 
 
 
 # Agent
 
-* [agent_plugin_dir]({{ site.url }}/{{ page.lang }}/agent_plugin_dir.html)
+* [agent_plugin_dir](agent_plugin_dir)
 
-* [allowed_ips]({{ site.url }}/{{ page.lang }}/allowed_ips.html)
+* [allowed_ips](allowed_ips)
 
-* [agent_load_limit]({{ site.url }}/{{ page.lang }}/agent_load_limit.html)
+* [agent_load_limit](agent_load_limit)
 
-* [agent_use_ssl]({{ site.url }}/{{ page.lang }}/agent_use_ssl.html) (0 || 1)
+* [agent_use_ssl](agent_use_ssl) (0 || 1)
 
-* [agent_log_execs]({{ site.url }}/{{ page.lang }}/agent_log_execs.html) --> only on V2 agent
+* [agent_log_execs](agent_log_execs) --> only on V2 agent
 
-* [host_name_allowed]({{ site.url }}/{{ page.lang }}/host_name_allowed.html)
+* [host_name_allowed](host_name_allowed)
 
 # UI
 
-* [services_per_page]({{ site.url }}/{{ page.lang }}/services_per_page.html)
+* [services_per_page](services_per_page)
 
-* [ajaxed]({{ site.url }}/{{ page.lang }}/ajaxed.html)
+* [ajaxed](ajaxed)
 
-* [disable_dropdown_search]({{ site.url }}/{{ page.lang }}/disable_dropdown_search.html)
+* [disable_dropdown_search](disable_dropdown_search)
 
-* [xml_remote_count]({{ site.url }}/{{ page.lang }}/xml_remote_count.html)
+* [xml_remote_count](xml_remote_count)
 
-* [xml_remote]({{ site.url }}/{{ page.lang }}/xml_remote.html)
+* [xml_remote](xml_remote)
 
-* [xml_alias]({{ site.url }}/{{ page.lang }}/xml_alias.html)
+* [xml_alias](xml_alias)
 
-* [special_addon_ui_x]({{ site.url }}/{{ page.lang }}/special_addon_ui_x.html)
+* [special_addon_ui_x](special_addon_ui_x)
 
-* [special_addon_ui_x_cnt]({{ site.url }}/{{ page.lang }}/special_addon_ui_x_cnt.html)
+* [special_addon_ui_x_cnt](special_addon_ui_x_cnt)
 
-* [special_addon_ui_x_x_name]({{ site.url }}/{{ page.lang }}/special_addon_ui_x_x_name.html)
+* [special_addon_ui_x_x_name](special_addon_ui_x_x_name)
 
-* [super_user]({{ site.url }}/{{ page.lang }}/super_user.html)
+* [super_user](super_user)
 
-* [quickview_enabled]({{ site.url }}/{{ page.lang }}/quickview_enabled.html)
+* [quickview_enabled](quickview_enabled)
 
-* [new.service.interval]({{ site.url }}/{{ page.lang }}/new.service.interval.html)
+* [new.service.interval](new.service.interval)
 
-* [new.service.type]({{ site.url }}/{{ page.lang }}/new.service.type.html)
+* [new.service.type](new.service.type)
 
-* [new.service.ack]({{ site.url }}/{{ page.lang }}/new.service.ack.html)
+* [new.service.ack](new.service.ack)
 
-* [new.service.retain]({{ site.url }}/{{ page.lang }}/new.service.retain.html)
+* [new.service.retain](new.service.retain)
 
-* [new.service.active.tcptimeout]({{ site.url }}/{{ page.lang }}/new.service.active.tcptimeout.html)
+* [new.service.active.tcptimeout](new.service.active.tcptimeout)
 
-* [new.service.active.plugin]({{ site.url }}/{{ page.lang }}/new.service.active.plugin.html)
+* [new.service.active.plugin](new.service.active.plugin)
 
-* [new.service.active.arguments]({{ site.url }}/{{ page.lang }}/new.service.active.arguments.html)
+* [new.service.active.arguments](new.service.active.arguments)
 
-* [new.service.passive.timeout]({{ site.url }}/{{ page.lang }}/new.service.passive.timeout.html)
+* [new.service.passive.timeout](new.service.passive.timeout)
 
-* [sync_auto_register]({{ site.url }}/{{ page.lang }}/sync_auto_register.html)
+* [sync_auto_register](sync_auto_register)
 
-* [sync_exclude_clients]({{ site.url }}/{{ page.lang }}/sync_exclude_clients.html)
+* [sync_exclude_clients](sync_exclude_clients)
 
-* [sync_default_pkg]({{ site.url }}/{{ page.lang }}/sync_default_pkg.html)
+* [sync_default_pkg](sync_default_pkg)
