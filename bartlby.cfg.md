@@ -5,7 +5,7 @@ Following options are required for the core configuration
 
 
 
-* [core_performance]({{ site.url }}/{{ page.lang }}/core_performance.html)
+* [core_performance](core_performance)
 
 * [data_library]({{ site.url }}/{{ page.lang }}/data_library.html)
 
