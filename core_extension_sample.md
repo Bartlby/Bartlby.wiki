@@ -1,39 +1,7 @@
-
 you have to set [extension](extension) and [extension_count](extension_count) to load it
+edit Makefile.am to add your sources and run `./autogen.sh´
 
-File: Makefile
 
-	
-	BARTLBY_BASE=/storage/SF.NET/BARTLBY/bartlby-core/
-	include ${BARTLBY_BASE}/Makefile.conf
-	
-	HELLOWORLD = ${BARTLBY_BASE}/src/global.o  ${BARTLBY_BASE}/src/config.o helloworld.o
-	
-	
-	.SUFFIXES: .c .S .o
-	
-	.c.o:
-	
-		$(CC) $(EXTRAOPTIONS) $(INCLUDE_LL) -I${BARTLBY_BASE}/include -c $<
-	
-	
-	
-	
-	helloworld: ${HELLOWORLD}
-		$(CC) -static  $(DYNLINK)  $(EXTRAOPTIONS) $(INCLUDE_LL) -o helloworld.so ${HELLOWORLD}
-	
-	
-	
-	
-	all:   helloworld
-		
-	
-	
-	
-	clean:
-		$(RMVFR) *.o 
-	
-	
 
 File: helloworld.c
 
