@@ -1,4 +1,3 @@
-
 # synopsis
 
 a Template for the notification text
@@ -6,17 +5,17 @@ a Template for the notification text
 you can use the following macros:
 
 
-* $READABLE_STATE
+* $READABLE_STATE$
 
-* $PROGNAME 
+* $PROGNAME$ 
 
-* $VERSION 
+* $VERSION$ 
 
-* $SERVER
+* $SERVER$
 
-* $SERVICE
+* $SERVICE$
 
-* $MESSAGE
+* $MESSAGE$
 
 	
 	trigger_msg=msg long long long string
