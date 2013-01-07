@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Specifies if the core should run as deamon or not

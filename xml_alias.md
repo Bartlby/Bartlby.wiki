@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets a alias for the XML remote system

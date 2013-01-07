@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 a comma seperated list of IP-Adresses wich are allowed to connect to this agent

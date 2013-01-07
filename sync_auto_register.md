@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies if client auto-register (via AgentSyncer) is enabled or not

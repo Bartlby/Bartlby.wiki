@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Set the Path where your triggers are located

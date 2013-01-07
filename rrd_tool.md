@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Set the path to the RRD tool the performance handler are using (should)

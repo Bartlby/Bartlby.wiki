@@ -1,4 +1,4 @@
-Output Path 
+
 on debian based systems!!
 
 

@@ -1,8 +1,8 @@
-Output Path 
+
 as the bartlby-ui XML RPC interface is using a HTTP basic authenhtication
 we need a modified version of a XML-RPC package as it is not RFC compiliant to use http authenthication
 
-example uses: modified version of [IXRLibrary]({{ site.url }}/{{ page.lang }}/http://scripts.incutio.com/xmlrpc/.html), the one wich is shipped with bartlby-ui
+example uses: modified version of [IXRLibrary](http://scripts.incutio.com/xmlrpc/), the one wich is shipped with bartlby-ui
 `<note>`
 should be located in bartlby-ui/IXR_Library.inc.php
 `</note>`

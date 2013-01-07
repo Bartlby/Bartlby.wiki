@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Specifies the path to your data loader library (i.e.: mysql.so)
@@ -17,11 +17,11 @@ Specifies the path to your data loader library (i.e.: mysql.so)
 # enables config options
 
 
-* [mysql_host]({{ site.url }}/{{ page.lang }}/mysql_host.html)
+* [mysql_host](mysql_host)
 
-* [mysql_user]({{ site.url }}/{{ page.lang }}/mysql_user.html)
+* [mysql_user](mysql_user)
 
-* [mysql_pw]({{ site.url }}/{{ page.lang }}/mysql_pw.html)
+* [mysql_pw](mysql_pw)
 
-* [mysql_db]({{ site.url }}/{{ page.lang }}/mysql_db.html)
+* [mysql_db](mysql_db)
 

@@ -1,4 +1,4 @@
-Output Path 
+
 
 *  download the .ISO image
 

@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 a Template for the notification text

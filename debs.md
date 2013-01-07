@@ -1,4 +1,4 @@
-Output Path 
+
 NOTES:
 if you are going to use the binary packages
 

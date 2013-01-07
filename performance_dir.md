@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the directory where your performance handlers are located

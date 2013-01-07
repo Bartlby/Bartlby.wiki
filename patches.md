@@ -1,4 +1,4 @@
-Output Path 
+
 as of "minimal" changes wich in most cases wont require a release of a new version
 you now can apply patches to the current source wich is released
 

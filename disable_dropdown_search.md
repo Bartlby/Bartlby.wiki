@@ -1,7 +1,7 @@
-Output Path 
+
 # synopsis
 
-set this to true if you want to disable the default dropdown search, rembeber you should then enable the [ajaxed]({{ site.url }}/{{ page.lang }}/ajaxed.html) option
+set this to true if you want to disable the default dropdown search, rembeber you should then enable the [ajaxed](ajaxed) option
 
 	
 	disable_dropdown_search=bool

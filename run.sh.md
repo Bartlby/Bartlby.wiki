@@ -1,4 +1,4 @@
-Output Path 
+
 	
 	#!/bin/sh
 	cd /usr/local/bartlby-agent

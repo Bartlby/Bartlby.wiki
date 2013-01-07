@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 a so called special variable with dynamic names

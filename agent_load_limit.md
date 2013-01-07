@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Specifies a integer value

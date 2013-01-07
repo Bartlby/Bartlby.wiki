@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Set Basedir, where the daemon chdirs() to

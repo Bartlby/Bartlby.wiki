@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the NUMBER of parallel running checks, this is a good tuning option if you have many many services

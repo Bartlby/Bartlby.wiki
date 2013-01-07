@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the mysql database to use

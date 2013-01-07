@@ -1,11 +1,11 @@
-Output Path 
+
 # Upgrade
 
 if you are using version 1.2.2 (Druid) and want to upgrade to the current version 1.2.3 (Cerebrum)
 
 you have to update bartlby-core,bartlby-php, bartlby-agent and for sure the bartlby-ui
 
-by just do the normal [installation steps]({{ site.url }}/{{ page.lang }}/start.html)
+by just do the normal [installation steps](start)
 
 
 `<note warning>`

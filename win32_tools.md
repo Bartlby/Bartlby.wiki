@@ -1,4 +1,4 @@
-Output Path 
+
 # Requirements
 
 Open the .sln file you want to compile

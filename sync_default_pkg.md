@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies wich package should be installed when a agent registers itself, if blank just the "INIT" service will be added

@@ -1,4 +1,4 @@
-Output Path 
+
 Notice: /tmp/Liquibase-DokuWiki-to-Markdown-Converter/input/scaling.txt (line 15): Possible nested indent, which isn't handled
 Notice: /tmp/Liquibase-DokuWiki-to-Markdown-Converter/input/scaling.txt (line 16): Possible nested indent, which isn't handled
 Notice: /tmp/Liquibase-DokuWiki-to-Markdown-Converter/input/scaling.txt (line 102): Possible nested indent, which isn't handled
@@ -44,11 +44,11 @@ There are some pitfalls you will **definitly** touch when you scale up to a BIG 
 You definitly will come in the situation that your configured service interval will not take place
 this happens when the round time takes really long
 
-you should take a look at [max_concurent_checks]({{ site.url }}/{{ page.lang }}/max_concurent_checks.html),[sched_round_pause]({{ site.url }}/{{ page.lang }}/sched_round_pause.html) and [max_load]({{ site.url }}/{{ page.lang }}/max_load.html)
+you should take a look at [max_concurent_checks](max_concurent_checks),[sched_round_pause](sched_round_pause) and [max_load](max_load)
 
-the [sched_round_pause]({{ site.url }}/{{ page.lang }}/sched_round_pause.html) should be **1**
+the [sched_round_pause](sched_round_pause) should be **1**
 
-remember that there are some "fork limit" when turning [max_concurent_checks]({{ site.url }}/{{ page.lang }}/max_concurent_checks.html) to a high value
+remember that there are some "fork limit" when turning [max_concurent_checks](max_concurent_checks) to a high value
 
 we mostly use a max_concurrent = 3 and a max_load up to 50
 
@@ -125,7 +125,7 @@ many services/servers may produce A LOT of tcp/ip traffic (but in a time of fibr
 The user interface may get a trouble-child when using many services
 
 *  Service Dropdowns
-    * The service dropdowns will get big, as of this some browsers may have problems to solve this look at the [ajaxed]({{ site.url }}/{{ page.lang }}/ajaxed.html) and [disable_dropdown_search]({{ site.url }}/{{ page.lang }}/disable_dropdown_search.html)
+    * The service dropdowns will get big, as of this some browsers may have problems to solve this look at the [ajaxed](ajaxed) and [disable_dropdown_search](disable_dropdown_search)
 
 *  Reports
     * Reports may consum a lot of CPU
@@ -146,7 +146,7 @@ this has several disadvantages
 
 *  RRD file may consum a lot of space
 
-you can either disable performance handlers [perfhandler_enabled]({{ site.url }}/{{ page.lang }}/perfhandler_enabled.html)
+you can either disable performance handlers [perfhandler_enabled](perfhandler_enabled)
 or you will have to oversize your HW setup to fix the list above
 
 its also one big point in the roadmap to support decentralized performance handlers 

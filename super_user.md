@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies the name of the user wich will be super_user even if he/she has'nt super_user right via the Worker->Permissions

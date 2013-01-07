@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets a label for the speciefid addon on the specified service_id

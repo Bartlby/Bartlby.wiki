@@ -1,4 +1,4 @@
-Output Path 
+
 # distributed monitoring
 
 distributed monitoring called DM from now on.
@@ -43,7 +43,7 @@ the extension is called "distributiv" it included in the source release under "b
 
 after you have the .SO file put it in /usr/local/bartlby/lib/
 
-add to your core config ([bartlby.cfg]({{ site.url }}/{{ page.lang }}/bartlby.cfg.html))
+add to your core config ([bartlby.cfg](bartlby.cfg))
 
 	
 	extension_count=1

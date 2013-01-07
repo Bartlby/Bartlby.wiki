@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 as wich user the deamon should run, note maybe it has to be the same as the webserver user

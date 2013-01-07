@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies the number of how many remote XML systems you want to include

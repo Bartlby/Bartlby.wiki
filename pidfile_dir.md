@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the directory where the pidfile (bartlby.pid) should be saved

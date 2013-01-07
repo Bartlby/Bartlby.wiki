@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Specifies the intervall in seconds of triggering notifications when system is in so called sirene mode

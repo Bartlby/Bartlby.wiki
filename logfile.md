@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 Set the path to the directory where the logfiles shoult be safed

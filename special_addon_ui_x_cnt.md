@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the amount of special addons for a specified service id

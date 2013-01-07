@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the size of the shared memory segment in MB's

@@ -1,4 +1,4 @@
-Output Path 
+
 as the bartlby-ui XML RPC interface is using a HTTP basic authenhtication
 we need a modified version of a XML-RPC package as it is not RFC compiliant to use http authenthication
 

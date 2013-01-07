@@ -1,5 +1,5 @@
-Output Path 
-you have to set [extension]({{ site.url }}/{{ page.lang }}/extension.html) and [extension_count]({{ site.url }}/{{ page.lang }}/extension_count.html) to load it
+
+you have to set [extension](extension) and [extension_count](extension_count) to load it
 
 File: Makefile
 

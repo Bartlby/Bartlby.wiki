@@ -1,4 +1,4 @@
-Output Path 
+
 You can use nearby everthing from bartlby in your prefererd 
 programming language
 
@@ -6,8 +6,8 @@ programming language
 here are a few examples
 
 
-*  [PHP]({{ site.url }}/{{ page.lang }}/ext_php.html)
+*  [PHP](ext_php)
 
-*  [Perl]({{ site.url }}/{{ page.lang }}/ext_perl.html)
+*  [Perl](ext_perl)
 
-*  [.NET]({{ site.url }}/{{ page.lang }}/ext_net.html)
+*  [.NET](ext_net)

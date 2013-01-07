@@ -1,47 +1,47 @@
-Output Path 
+
 ~~NOTOC~~
  
 
 ## Index
 
-*  [Home]({{ site.url }}/{{ page.lang }}//start.html)
+*  [Home](/start)
 
-*  [Bartlby.cfg]({{ site.url }}/{{ page.lang }}//bartlby.cfg.html)
+*  [Bartlby.cfg](/bartlby.cfg)
 
-*  [Patches]({{ site.url }}/{{ page.lang }}//Patches.html)
+*  [Patches](/Patches)
 
 
 ## Binaries
 
-*  [Debian Packages]({{ site.url }}/{{ page.lang }}//debs.html)
+*  [Debian Packages](/debs)
 
-*  [Live-CD]({{ site.url }}/{{ page.lang }}//livecd.html)
+*  [Live-CD](/livecd)
 
-*  [apt-get]({{ site.url }}/{{ page.lang }}//apt-get.html)
+*  [apt-get](/apt-get)
 
 ## Scaling
 
-*  [HOWTO run a BIG setup]({{ site.url }}/{{ page.lang }}//scaling.html)
+*  [HOWTO run a BIG setup](/scaling)
 
-*  [Managing MANY agents]({{ site.url }}/{{ page.lang }}//ui-extensions/agentsyncer.html)
+*  [Managing MANY agents](/ui-extensions/agentsyncer)
 
 ## XML-RPC
 
-*  [using your preferred language]({{ site.url }}/{{ page.lang }}//other_languages.html)
+*  [using your preferred language](/other_languages)
 
 ### Extensions
 
-*  [Core extension HOWTO]({{ site.url }}/{{ page.lang }}/core_extension_sample.html)
+*  [Core extension HOWTO](core_extension_sample)
 
-*  [UI Extension Index]({{ site.url }}/{{ page.lang }}/ui-extensions/01index.html)
+*  [UI Extension Index](ui-extensions/01index)
     
 ## Release-names
 
-*  [History]({{ site.url }}/{{ page.lang }}//release_table.html)
+*  [History](/release_table)
 
 ## Wiki Syntax
 
-*  [wiki:syntax]({{ site.url }}/{{ page.lang }}/wiki/syntax.html)
+*  [wiki:syntax](wiki/syntax)
 
 
 
@@ -49,4 +49,4 @@ Output Path
 \\
 \\
 \\
-[edit this sidebar]({{ site.url }}/{{ page.lang }}//sidebar.html)
+[edit this sidebar](/sidebar)

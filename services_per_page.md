@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies how many services per host should be displayed befor the "pagebreakers" apear

@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the mysql host to connect to

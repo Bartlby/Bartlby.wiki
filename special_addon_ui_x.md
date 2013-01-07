@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets a html content for the speciefid addon on the specified service_id

@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 specifies if bartlby should immediatly write back the service output and status to the dataloader (default: mysql) or not

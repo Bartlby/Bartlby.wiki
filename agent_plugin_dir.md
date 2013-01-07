@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 sets the path where the plugins are located

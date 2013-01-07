@@ -1,4 +1,4 @@
-Output Path 
+
 # synopsis
 
 with this option you can globaly disable all performance handler calls
