@@ -1,15 +1,6 @@
-
 # Support
 
-## Ticket
-
-You can open a ticket at www.bartlby.org look for the navigation point "Tickets"
-normaly you should get a response within 24h 
-
-## IRC
-
-you can join **#bartlby** @ irc.freenode.net with your preferred irc client.
-
+use GitHub
 
 ## E-Mail / Personal
 
