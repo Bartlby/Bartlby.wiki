@@ -1,7 +1,5 @@
-
 # Core
 
-Following options are required for the core configuration
 
 
 
