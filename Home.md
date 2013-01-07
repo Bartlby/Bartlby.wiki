@@ -1,8 +1,8 @@
 # Installation
-[INSTALL](INSTALL)
 
-[INSTALL](INSTALL) - from ground up
 
-[CONFIG](bartlby.cfg)
+[INSTALL](https://github.com/Bartlby/Bartlby/wiki/INSTALL) - from ground up
 
-[Scaling for large networks](scaling)
+[CONFIG](https://github.com/Bartlby/Bartlby/wiki/bartlby.cfg)
+
+[Scaling for large networks](https://github.com/Bartlby/Bartlby/wiki/scaling)
