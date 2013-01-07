@@ -1,5 +1,5 @@
 you have to set [extension](extension) and [extension_count](extension_count) to load it
-edit Makefile.am to add your sources and run `./autogen.sh´
+edit Makefile.am to add your sources and run `./autogen.sh`
 
 
 
@@ -125,4 +125,3 @@ File: helloworld.c
 		return EXTENSION_OK;
 	}
 	
-
