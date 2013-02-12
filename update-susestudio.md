@@ -1,10 +1,10 @@
 make DB Dump
-mysqldump bartlbydev > /var/www/htdocs/bartlby.januschka.com/mydb.sql
-bzip2 /var/www/htdocs/bartlby.januschka.com/mydb.sql
+mysqldump --databases=bartlbydev > /var/www/htdocs/bartlby.januschka.com/bartlbydev.sql
+bzip2 /var/www/htdocs/bartlby.januschka.com/bartlbydev.sql
 
 upload the dump:
 http://susestudio.com/appliance/edit/825101#/configuration
-URL: www.bartlby.org//mydb.sql.bz2
+URL: www.bartlby.org//bartlbydev.sql.bz2
 
 call make_susestuio.sh
 target url: www.bartlby.org/bartlby.tar.bz2 
