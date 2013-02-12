@@ -69,7 +69,11 @@ make install
 
 bartlby-ui:
 rm -vf setup.php
+rm -vfr /srv/www/htdocs/bartlby-ui/
+mkdir /srv/www/htdocs/bartlby-ui/
+mkdir /srv/www/htdocs/bartlby-ui/rrd
 cp -pva * /srv/www/htdocs/bartlby-ui/
+chmod -R a+rwx /srv/www/htdocs/bartlby-ui/
 
 
 
@@ -77,9 +81,9 @@ cp -pva * /srv/www/htdocs/bartlby-ui/
 
 make tar of installed files
 
-tar cjvf /root/bartlby-core.tar /opt/bartlby/
-tar cjvf /root/bartlby-agent.tar /opt/bartlby-agent/
-tar cjvf /root/bartlby-ui.tar /srv/www/htdocs/bartlby-ui/
+tar cjvf /root/bartlby-core.tar.bz2 /opt/bartlby/
+tar cjvf /root/bartlby-agent.tar.bz2 /opt/bartlby-agent/
+tar cjvf /root/bartlby-ui.tar.bz2 /srv/www/htdocs/bartlby-ui/
 
 
 download following files
@@ -90,8 +94,20 @@ download following files
 
 
 
+REMOVE FILES
+http://susestudio.com/appliance/edit/825101#/files
+
+delete the core,ui, agent bz2
+and the php.so
+
+upload them (the new ones)
+specify paths
+
+bartlby.so -> /usr/lib64/php5/extensions/
+the bz2 archoves should extract to /
+
+
 
 
 
  
-
