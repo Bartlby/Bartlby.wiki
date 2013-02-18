@@ -9,7 +9,8 @@ expect you have a freshly installed debian running :)
 download the debian packages and put them to: `/root/RELEASE/BIN/`
 
 #install
-`/root/RELEASE/BIN/`
+`cd /root/RELEASE/BIN/`
+
 `dpkg -i *.deb` 
 
 #RESOLVE DEPENCIES:
