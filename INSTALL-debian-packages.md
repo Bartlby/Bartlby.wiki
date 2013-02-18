@@ -25,8 +25,10 @@ http://HOSTNAME/bartlby-ui/
 #USE YOUR SOURCES:
 edit /etc/apt/sources.list
 add the following entry
+
 `deb http://bartlby.org/Bartlby/debs     binary/`
 
 
 `apt-get update`
+
 `apt-get install bartlby-php bartlby-core bartlby-ui bartlby-agent bartlby-plugins`
