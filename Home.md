@@ -1,6 +1,6 @@
 # Installation
 
-[INSTALL-DEBS](INSTALL-.DEBS) - from deb packages
+[INSTALL-DEBS](INSTALL-debian-packages) - from deb packages
 
 [INSTALL](https://github.com/Bartlby/Bartlby/wiki/INSTALL) - from ground up
 
