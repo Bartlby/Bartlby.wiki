@@ -15,7 +15,7 @@ download the debian packages and put them to: `/root/RELEASE/BIN/`
 #RESOLVE DEPENCIES:
 `apt-get install -f`
 #fix ui permissions
-`chmod -R a+rw /var/www/bartlby-ui/
+`chmod -R a+rw /var/www/bartlby-ui/`
 
 #surf to the UI
 http://HOSTNAME/bartlby-ui/
