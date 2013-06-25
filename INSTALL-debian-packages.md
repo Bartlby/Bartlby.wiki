@@ -1,7 +1,7 @@
 expect you have a freshly installed debian running :)
 
 
-(debian-6.0.6-amd64-netinst.iso) - used for this document.
+(debian-7.1.0-amd64-netinst.iso) - used for this document.
 
 
 
