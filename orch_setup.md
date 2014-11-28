@@ -15,7 +15,7 @@ upstream_enabled=true
 upstream_host=bartlby-master.kite
 upstream_port=9031
 upstream_my_node_id=0
-
+portier_password=123
 
 on master:
 
