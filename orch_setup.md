@@ -50,3 +50,35 @@ orch db db: bartlby
 orch external port: 9031
 orch master pw: 123
 
+
+
+for each node
+add nodes:
+Sites->Manage->Nodes->Add Node
+
+Alias: bartlby-node01
+core path: /opt/bartlby/
+ui path: /var/www/bartlby-ui
+keyfile: /opt/bartlby/keys/bartlby_master.priv (as seen from master)
+ssh-ip: bartlby-node01.kite
+ssh-user: root
+type: Orchestra Node
+Reload DB before Transfer: On
+
+
+PULL FOLDERS:
+/var/www/bartlby-ui/rights/:%UINODEPATH%/rights/
+/var/www/bartlby-ui/store/:%UINODEPATH%/store/
+/var/www/bartlby-ui/rrd/:%UINODEPATH%/rrd/
+/opt/bartlby/var/log/:%CORENODEPATH%/log/
+
+
+PUSH FOLDERS:
+%UINODEPATH%/rights/:/var/www/bartlby-ui/rights/
+
+SAVE
+
+
+activate node (checkbox)
+
+
