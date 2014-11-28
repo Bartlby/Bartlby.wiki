@@ -9,3 +9,5 @@
 [Scaling for large networks](https://github.com/Bartlby/Bartlby/wiki/scaling)
 
 [Distributed Monitoring / HA](https://github.com/Bartlby/Bartlby/wiki/distributed)
+
+[ORCH SETUP](https://github.com/Bartlby/Bartlby/wiki/orch_setup)
