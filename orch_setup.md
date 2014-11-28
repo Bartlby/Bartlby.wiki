@@ -7,6 +7,15 @@ start multiple instances
 * node03
 
 
+on each node enable notification upstreaming - so the master is the one who manages notifications (and the nodes do not require to have users)
+/opt/bartlby/etc/bartlby.cfg
+
+upstream_has_local_users=false
+upstream_enabled=true
+upstream_host=bartlby-master.kite
+upstream_port=9031
+upstream_my_node_id=0
+
 
 on master:
 
