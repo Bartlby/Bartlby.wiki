@@ -77,14 +77,9 @@ Reload DB before Transfer: On
 
 
 PULL FOLDERS:
-/var/www/bartlby-ui/rights/:%UINODEPATH%/rights/
-/var/www/bartlby-ui/store/:%UINODEPATH%/store/
-/var/www/bartlby-ui/rrd/:%UINODEPATH%/rrd/
-/opt/bartlby/var/log/:%CORENODEPATH%/log/
-
+/var/www/bartlby-ui/rrd/:/var/www/bartlby-ui/rrd/
 
 PUSH FOLDERS:
-%UINODEPATH%/rights/:/var/www/bartlby-ui/rights/
 
 SAVE
 
