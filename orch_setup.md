@@ -15,6 +15,16 @@ cd /opt/bartlby/keys
 leave the password empty
 ssh-keygen -t rsa -C "BARTLBY MASTER KEY" -f bartlby_master.priv
 
+mkdir /opt/bartlby/nodes/
+mkdir /var/www/bartlby-ui/nodes/
+
+mysql -u root --password=docker 
+grant all on bartlby.* to 'orch'@'%' identified by 'orch';
+
+
+edit /opt/bartlby/etc/bartlby.cfg 
+add: portier_password=123
+
 transfer keys to nodes
 ssh-copy-id -i bartlby_master.priv root@bartlby-node01.kite
 ssh-copy-id -i bartlby_master.priv root@bartlby-node02.kite
@@ -25,3 +35,18 @@ ssh-copy-id -i bartlby_master.priv root@bartlby-node03.kite
 
 go on master gui:
 Sites->Manage->Master Settings
+local-ui-path: /var/www/bartlby-ui/
+local-core-path: /opt/bartlby/
+local-cor-rep-path: /opt/bartlby/nodes/
+local-ui-rep-path: /var/www/bartlby-ui/nodes/
+
+
+orch external name:
+bartlby-master.kite
+
+orch db user: orch
+orch db pw: orch
+orch db db: bartlby
+orch external port: 9031
+orch master pw: 123
+
