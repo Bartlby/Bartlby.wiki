@@ -19,3 +19,9 @@ transfer keys to nodes
 ssh-copy-id -i bartlby_master.priv root@bartlby-node01.kite
 ssh-copy-id -i bartlby_master.priv root@bartlby-node02.kite
 ssh-copy-id -i bartlby_master.priv root@bartlby-node03.kite
+
+
+
+
+go on master gui:
+Sites->Manage->Master Settings
