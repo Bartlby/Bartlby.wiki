@@ -24,6 +24,7 @@ grant all on bartlby.* to 'orch'@'%' identified by 'orch';
 
 edit /opt/bartlby/etc/bartlby.cfg 
 add: portier_password=123
+adopt allowed_ips= add the node01,node02 ips
 
 transfer keys to nodes
 ssh-copy-id -i bartlby_master.priv root@bartlby-node01.kite
